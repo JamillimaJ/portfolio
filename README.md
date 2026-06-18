@@ -1,6 +1,6 @@
-# JHR Portfolio
+# My Portfolio
 
-A personal portfolio website for Jamil Hasan Rahul, built with Next.js, React, Tailwind CSS, TypeScript, and Framer Motion.
+A personal portfolio website for Myself, built with Next.js, React, Tailwind CSS, TypeScript, and Framer Motion.
 
 ## Overview
 
