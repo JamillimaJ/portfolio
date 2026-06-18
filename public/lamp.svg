@@ -1,0 +1,78 @@
+<svg viewBox="0 0 376 432" xmlns="http://www.w3.org/2000/svg" width="376" height="432">
+  <defs>
+    <radialGradient id="bulbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stopColor="#FFFFFF" stopOpacity="1"/>
+      <stop offset="40%"  stopColor="#FFD166" stopOpacity="0.8"/>
+      <stop offset="100%" stopColor="#FFD166" stopOpacity="0"/>
+    </radialGradient>
+    <radialGradient id="beam" cx="50%" cy="100%" r="100%">
+      <stop offset="0%"   stopColor="#FFE080" stopOpacity="0.55"/>
+      <stop offset="100%" stopColor="#FFE080" stopOpacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="312" cy="426" rx="62" ry="10" fill="rgba(0,0,0,0.10)"/>
+
+  <!-- Base -->
+  <ellipse cx="312" cy="412" rx="60" ry="16" fill="#E84B4B"/>
+  <ellipse cx="308" cy="408" rx="52" ry="10" fill="#F06060" opacity="0.35"/>
+
+  <!-- Pillar -->
+  <rect x="305" y="370" width="15" height="43" rx="5" fill="#4DC5CF"/>
+
+  <!-- Lower arm bars -->
+  <line x1="298.61" y1="357.72" x2="254.61" y2="229.72" stroke="#4DC5CF" stroke-width="8"  stroke-linecap="round"/>
+  <line x1="285.39" y1="362.28" x2="241.39" y2="234.28" stroke="#4DC5CF" stroke-width="8"  stroke-linecap="round"/>
+
+  <!-- Wire lower -->
+  <path d="M 292 360 C 276 310 256 264 248 232" stroke="#2B2B42" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Lower joint -->
+  <circle cx="292" cy="360" r="14" fill="#E84B4B"/>
+  <circle cx="286" cy="354" r="3.5" fill="#C43030"/>
+  <circle cx="298" cy="354" r="3.5" fill="#C43030"/>
+  <circle cx="292" cy="366" r="3.5" fill="#C43030"/>
+
+  <!-- Elbow joint -->
+  <circle cx="248" cy="232" r="22" fill="#4DC5CF"/>
+  <circle cx="248" cy="232" r="14" fill="#E84B4B"/>
+  <circle cx="242" cy="226" r="4"   fill="#C43030"/>
+  <circle cx="254" cy="226" r="4"   fill="#C43030"/>
+  <circle cx="248" cy="238" r="4"   fill="#C43030"/>
+
+  <!-- Upper arm bars -->
+  <line x1="253.84" y1="230.64" x2="233.84" y2="144.64" stroke="#4DC5CF" stroke-width="7"  stroke-linecap="round"/>
+  <line x1="242.16" y1="233.36" x2="222.16" y2="147.36" stroke="#4DC5CF" stroke-width="7"  stroke-linecap="round"/>
+
+  <!-- Wire upper -->
+  <path d="M 248 232 C 240 200 234 172 228 146" stroke="#2B2B42" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Connector neck → dome rim -->
+  <line x1="228" y1="146" x2="213" y2="140" stroke="#4DC5CF" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Wire to dome -->
+  <path d="M 228 146 C 210 142 190 134 156 118" stroke="#2B2B42" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Light beam -->
+  <path d="M 156 118 L 10 380 L 302 380 Z" fill="url(#beam)" opacity="0.22"/>
+
+  <!-- Dome outer -->
+  <circle cx="156" cy="118" r="62" fill="#4DC5CF"/>
+  <!-- Dome mid ring -->
+  <circle cx="156" cy="118" r="52" fill="#7DD8DF"/>
+  <!-- Interior -->
+  <circle cx="156" cy="118" r="42" fill="#E8FAFB"/>
+  <!-- Bulb glow -->
+  <circle cx="156" cy="118" r="36" fill="url(#bulbGlow)" opacity="0.6"/>
+  <!-- Bulb -->
+  <circle cx="156" cy="118" r="20" fill="#FFD166"/>
+  <!-- Dome rim stroke -->
+  <circle cx="156" cy="118" r="62" fill="none" stroke="#3AB8BF" stroke-width="3"/>
+
+  <!-- Neck joint -->
+  <circle cx="228" cy="146" r="10" fill="#4DC5CF"/>
+  <circle cx="228" cy="146" r="6"  fill="#E84B4B"/>
+  <circle cx="222" cy="140" r="2.5" fill="#C43030"/>
+  <circle cx="234" cy="140" r="2.5" fill="#C43030"/>
+</svg>
