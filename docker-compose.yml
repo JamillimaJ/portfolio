@@ -1,0 +1,9 @@
+services:
+  portfolio:
+    build: .
+    container_name: jhr-portfolio
+    ports:
+      - "3384:3384"
+    restart: always
+    environment:
+      - NODE_ENV=production
